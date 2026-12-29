@@ -1,0 +1,264 @@
+{
+  "declarations_audited": 908,
+  "files_sha256": {
+    ".gitignore": "5375c2c5e323f40c0031aa8c82f66bb9197214001039e6a8c9ff2a5eb3aa24a9",
+    "KERNELS.md": "45336ad3e9acbdad41971ab38b031f99bde069c0c294cadefa40c85cfd8052fa",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "README.md": "ba7e66b362d718acb0fb3ec8198cb36d4e41601aa332bec52489820f73dd7ce6",
+    "REPORT.md": "6dfb41bb2a97e10df518077bf9ad8804b6bb9e21d8492201495a83f098d83083",
+    "Solution.lean": "a9729e46df765a36c0077e0f7611a65dcbe43c663583e894f1a114be43c5f760",
+    "TDopedIC.lean": "81e99febe87f8ba797cbf01f8943d173fa377a82fbe38eb809047a3311ecb00c",
+    "TDopedIC/Boxes.lean": "cde8f0881a7e630da3b68decf887d91072b316a4f05e6651b6539abe42f1e4bc",
+    "TDopedIC/Circuit.lean": "9b705ac29e23f2a3fb7f36ccbbc95523bcf6b3ad840828bf012a7e1836bcc8b6",
+    "TDopedIC/Compress.lean": "a0fbf62bf6b42fa69b381ae2cb1727506a0f99291ad3d0d8aca01e5c5a5a1c81",
+    "TDopedIC/Defs.lean": "3076e08575ba21ce57442d84d517db7b0bf3de78ad4194c1b5eede6394f0094c",
+    "TDopedIC/Exact.lean": "9a59dc3bcbf4e4220e3992d5d7de209900010e2b2ccaea54577cb9959f5cc952",
+    "TDopedIC/FiniteBudget.lean": "99829d4690ea783e2668bedb9d8615cddedacf1cec26a02118a5bff542caabb7",
+    "TDopedIC/Isometry.lean": "a8a569939ac018a9502ae61ec12a11bcb6d54211484d3154100cb56b9fd61013",
+    "TDopedIC/Propagation.lean": "d33864c0d15d586a7719428566f2ff06df89edd77a53ac094b56c3b64bb452ab",
+    "TDopedIC/Rate.lean": "b6fb198b770e6f37b28a26bcc6485ab8d1c426dfa54b2a9f56d7df0c9724bcd9",
+    "TDopedIC/Small.lean": "8216d2b419d9eecad3d9617c3b295a447c815b4b56e4c3f9e574b8d1e29da018",
+    "TDopedIC/Symplectic.lean": "d3b8077a6f2e15178c40cfbfeb1d09830158ff52b4ce54721b1c2791e066962d",
+    "TDopedIC/Threshold.lean": "7981eca0ef7f26357e8a7a862ec0aa4aacb2fcfcc1b843224335e7f343188707",
+    "lake-manifest.json": "c4fc23bce37c5aaf1049e97eff3fd402249979aa1b9a297909171a5bdce531d6",
+    "lakefile.toml": "796fd8528f88c5979767d1749e9dfa6de5db2c887302aa9436cc49f93f6ee710",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "scripts/Audit.lean": "20d0cbe251952b697c37f035b817be2144b3a2dd3fdaad6ce8ca75acc7fe2441",
+    "scripts/contract.json": "2adb7f22238a18e55ed325489fbf793a010af8055c10c922a549165afc6c01c2",
+    "scripts/crosscheck.py": "1fcfc1d94bc4e4da026743629feb591c581a3ade7740f3e0efb4be60d124bb58",
+    "scripts/kernel_contract.py": "759078fc5bc687389a6720d87d5460f41832bc5eca1027c8ed1847e86d1af5d0",
+    "scripts/obstruction.cpp": "00cff3ea9f358123d6bbd5f46cb6a5408dff7e5d9aae8c35b3ed30b4d228a098",
+    "scripts/pencil.py": "25d56b9069ab902f0765cd304a6e09809cea17a19a607566ac6275cb4191d141",
+    "scripts/pencil7.cpp": "81c2ce2df0f1cf3fe74a1f49935f6b273f354c634ea4603ade54b39095db0f6d",
+    "scripts/reserve.cpp": "adb33668d8fbd1e2162c8074e260ecf7669f63efe9e92853c9cb35566600eb04",
+    "scripts/seven.cpp": "388f6ddf79d2cf59aa1affdeefa6e84f90ed41effcd6390b6c3acfbe09fe3ac4",
+    "verify_v6.py": "a86d3497e7b1848d85a7f41dfdea1229adb19e6881c0e82bbcf7cb614a8666f2"
+  },
+  "independent_output_sha256": {
+    "obstruction": "4cb45c3d5d84641f963d535d6c69abfac28a7aa8e9285da8a5f95a28abfb4542",
+    "pauli": "1f51c0748cd87fb0a37c8bbbf6738d3aaf7bf13014c261bd8a73992d10e37baf",
+    "pencil": "dbc2622f5051e65a99b926592b580c09b251c3887eca57853889e764a5b40178",
+    "pencil7": "b5e20040c8f93cd953cd8c2dbc7e737728a24260d4f4a42faca7d5f5356ba5c7",
+    "reserve": "109732fce8c4423d37d538a4eec61ceb5e921ac11abc1a4b670477e824f7f06d",
+    "seven": "0f9bb806fbcd59143099aea4b9eb46569c5260e37b9da272e5d0b1ea8766e1fc"
+  },
+  "lean": "4.36.0",
+  "license": "Apache-2.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "modules_replayed": [
+    "Solution",
+    "TDopedIC",
+    "TDopedIC.Boxes",
+    "TDopedIC.Circuit",
+    "TDopedIC.Compress",
+    "TDopedIC.Defs",
+    "TDopedIC.Exact",
+    "TDopedIC.FiniteBudget",
+    "TDopedIC.Isometry",
+    "TDopedIC.Propagation",
+    "TDopedIC.Rate",
+    "TDopedIC.Small",
+    "TDopedIC.Symplectic",
+    "TDopedIC.Threshold"
+  ],
+  "package": "tdoped_ic_tcount_refutation",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "receipt_sha256": "361a52df21e9841852df3e578786de39d3f48aac84f95c4dc832d38c8272fbce",
+  "schema": 2,
+  "six_kernel_contract": {
+    "inputs": {
+      "control": {
+        "identical_prefix_bytes": 178713179,
+        "negative_sha256": "65db4478907a4a7b5603055ca23e8018c38373df4af082de3aed32c3df249b5e",
+        "reused_expression": false,
+        "target": "TDopedIC.sharp_t_budget",
+        "transform": "P -> Not P",
+        "type_after": 3137268,
+        "type_before": 3136671,
+        "unchanged_proof": 3137267
+      },
+      "export": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "constants_in_closure": 30718,
+        "positive_sha256": "29b7bf84db2de0970d3514e037220fce33e1e83997385436b26544cfc653be81",
+        "theorems_in_closure": 21326,
+        "version": {
+          "exporter": {
+            "name": "lean4export",
+            "version": "3.1.0"
+          },
+          "format": {
+            "version": "3.1.0"
+          },
+          "lean": {
+            "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+            "version": "4.36.0"
+          }
+        }
+      },
+      "inventory": {
+        "compiler_only": [
+          "TDopedIC.Gate.ctorIdx._impl",
+          "TDopedIC.Small.rows._unsafe_rec",
+          "TDopedIC.Small.suffix._unsafe_rec",
+          "TDopedIC.allLocalGates._unsafe_rec",
+          "TDopedIC.allLocalGatesInv._unsafe_rec",
+          "TDopedIC.recBound._unsafe_rec",
+          "TDopedIC.suffixGadgets._unsafe_rec",
+          "_private.Solution.0.TDopedIC.recBoundIter._unsafe_rec"
+        ],
+        "entries": 908,
+        "logical_roots": 900,
+        "modules": [
+          "Solution",
+          "TDopedIC",
+          "TDopedIC.Boxes",
+          "TDopedIC.Circuit",
+          "TDopedIC.Compress",
+          "TDopedIC.Defs",
+          "TDopedIC.Exact",
+          "TDopedIC.FiniteBudget",
+          "TDopedIC.Isometry",
+          "TDopedIC.Propagation",
+          "TDopedIC.Rate",
+          "TDopedIC.Small",
+          "TDopedIC.Symplectic",
+          "TDopedIC.Threshold"
+        ],
+        "named_targets": [
+          "TDopedIC.not_two_n_t_gates_necessary",
+          "TDopedIC.exists_ic_circuit_37_73",
+          "TDopedIC.exists_ic_circuit_52_100",
+          "TDopedIC.exists_ic_circuit_109_200",
+          "TDopedIC.exists_ic_circuit_of_recBound_eq_zero",
+          "TDopedIC.asymptotic_t_count_upper_bound",
+          "TDopedIC.infinitely_many_counterexamples",
+          "TDopedIC.recBound_volume",
+          "TDopedIC.recBound_capacity",
+          "TDopedIC.recBound_rate",
+          "TDopedIC.recBound_budget_iff",
+          "TDopedIC.first_recBound_violation",
+          "TDopedIC.Small.circuit_ic",
+          "TDopedIC.Small.witness_spec",
+          "TDopedIC.Small.smallCircuit_spec",
+          "TDopedIC.exists_ic_circuit_37_73_single_register",
+          "TDopedIC.Propagation.tracks",
+          "TDopedIC.labels_of_span",
+          "TDopedIC.isotropic_of_labels",
+          "TDopedIC.exists_f2_cover_of_cover",
+          "TDopedIC.achievable_iff_cover",
+          "TDopedIC.achievable_iff_labels",
+          "TDopedIC.achievable_iff_selected",
+          "TDopedIC.normalize_ic",
+          "TDopedIC.Achievable.volume",
+          "TDopedIC.minimumT_achievable",
+          "TDopedIC.exact_t_count",
+          "TDopedIC.minimumT_subadditive",
+          "TDopedIC.all_large_refutations",
+          "TDopedIC.firstBreak_spec",
+          "TDopedIC.firstBreak_dichotomy",
+          "TDopedIC.tendsto_minimumT",
+          "TDopedIC.optimalRate_iff",
+          "TDopedIC.Boxes.occupancy",
+          "TDopedIC.Boxes.incidence",
+          "TDopedIC.Achievable.capacity",
+          "TDopedIC.Achievable.rate",
+          "TDopedIC.optimalRate_eq",
+          "TDopedIC.tendsto_minimumT_exact",
+          "TDopedIC.sharp_t_budget",
+          "TDopedIC.first_three",
+          "TDopedIC.achievable_of_reserve",
+          "TDopedIC.minimumT_sandwich",
+          "TDopedIC.ic_109_199",
+          "TDopedIC.ic_200_356",
+          "TDopedIC.ic_1000_1728"
+        ],
+        "root_inventory_sha256": "b304dc3ee8b2ebd5a50501432ed0f04c0fdee60f5cf057d98baef12591efb684",
+        "theorems": 724
+      }
+    },
+    "kernels": {
+      "Lean default": {
+        "executable_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798",
+        "negative": {
+          "exit": 1,
+          "verdict": "declaration_type_mismatch"
+        },
+        "positive": {
+          "exit": 0,
+          "verdict": "accepted"
+        },
+        "program": "leanchecker"
+      },
+      "Lean paranoid": {
+        "executable_sha256": "cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6",
+        "negative": {
+          "exit": 1,
+          "verdict": "declaration_type_mismatch"
+        },
+        "positive": {
+          "exit": 0,
+          "verdict": "accepted"
+        },
+        "program": "leanchecker-paranoid"
+      },
+      "con-leche": {
+        "executable_sha256": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193",
+        "negative": {
+          "exit": 1,
+          "verdict": "declaration_type_mismatch"
+        },
+        "positive": {
+          "exit": 0,
+          "verdict": "accepted"
+        },
+        "program": "con-leche"
+      },
+      "con-ron": {
+        "executable_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+        "negative": {
+          "exit": 1,
+          "verdict": "declaration_type_mismatch"
+        },
+        "positive": {
+          "exit": 0,
+          "verdict": "accepted"
+        },
+        "program": "con-ron"
+      },
+      "lean4lean": {
+        "executable_sha256": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+        "negative": {
+          "exit": 1,
+          "verdict": "declaration_type_mismatch"
+        },
+        "positive": {
+          "exit": 0,
+          "verdict": "accepted"
+        },
+        "program": "lean4lean"
+      },
+      "nanoda": {
+        "executable_sha256": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8",
+        "negative": {
+          "exit": 101,
+          "verdict": "definitional_equality_failed"
+        },
+        "positive": {
+          "exit": 0,
+          "verdict": "accepted"
+        },
+        "program": "nanoda_bin"
+      }
+    }
+  },
+  "warnings_as_errors": true
+}

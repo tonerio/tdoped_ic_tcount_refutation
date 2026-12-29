@@ -1,0 +1,115 @@
+{
+  "control": {
+    "identical_prefix_bytes": 178713179,
+    "negative_sha256": "65db4478907a4a7b5603055ca23e8018c38373df4af082de3aed32c3df249b5e",
+    "reused_expression": false,
+    "target": "TDopedIC.sharp_t_budget",
+    "transform": "P -> Not P",
+    "type_after": 3137268,
+    "type_before": 3136671,
+    "unchanged_proof": 3137267
+  },
+  "export": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "constants_in_closure": 30718,
+    "positive_sha256": "29b7bf84db2de0970d3514e037220fce33e1e83997385436b26544cfc653be81",
+    "theorems_in_closure": 21326,
+    "version": {
+      "exporter": {
+        "name": "lean4export",
+        "version": "3.1.0"
+      },
+      "format": {
+        "version": "3.1.0"
+      },
+      "lean": {
+        "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "version": "4.36.0"
+      }
+    }
+  },
+  "inventory": {
+    "compiler_only": [
+      "TDopedIC.Gate.ctorIdx._impl",
+      "TDopedIC.Small.rows._unsafe_rec",
+      "TDopedIC.Small.suffix._unsafe_rec",
+      "TDopedIC.allLocalGates._unsafe_rec",
+      "TDopedIC.allLocalGatesInv._unsafe_rec",
+      "TDopedIC.recBound._unsafe_rec",
+      "TDopedIC.suffixGadgets._unsafe_rec",
+      "_private.Solution.0.TDopedIC.recBoundIter._unsafe_rec"
+    ],
+    "entries": 908,
+    "logical_roots": 900,
+    "modules": [
+      "Solution",
+      "TDopedIC",
+      "TDopedIC.Boxes",
+      "TDopedIC.Circuit",
+      "TDopedIC.Compress",
+      "TDopedIC.Defs",
+      "TDopedIC.Exact",
+      "TDopedIC.FiniteBudget",
+      "TDopedIC.Isometry",
+      "TDopedIC.Propagation",
+      "TDopedIC.Rate",
+      "TDopedIC.Small",
+      "TDopedIC.Symplectic",
+      "TDopedIC.Threshold"
+    ],
+    "named_targets": [
+      "TDopedIC.not_two_n_t_gates_necessary",
+      "TDopedIC.exists_ic_circuit_37_73",
+      "TDopedIC.exists_ic_circuit_52_100",
+      "TDopedIC.exists_ic_circuit_109_200",
+      "TDopedIC.exists_ic_circuit_of_recBound_eq_zero",
+      "TDopedIC.asymptotic_t_count_upper_bound",
+      "TDopedIC.infinitely_many_counterexamples",
+      "TDopedIC.recBound_volume",
+      "TDopedIC.recBound_capacity",
+      "TDopedIC.recBound_rate",
+      "TDopedIC.recBound_budget_iff",
+      "TDopedIC.first_recBound_violation",
+      "TDopedIC.Small.circuit_ic",
+      "TDopedIC.Small.witness_spec",
+      "TDopedIC.Small.smallCircuit_spec",
+      "TDopedIC.exists_ic_circuit_37_73_single_register",
+      "TDopedIC.Propagation.tracks",
+      "TDopedIC.labels_of_span",
+      "TDopedIC.isotropic_of_labels",
+      "TDopedIC.exists_f2_cover_of_cover",
+      "TDopedIC.achievable_iff_cover",
+      "TDopedIC.achievable_iff_labels",
+      "TDopedIC.achievable_iff_selected",
+      "TDopedIC.normalize_ic",
+      "TDopedIC.Achievable.volume",
+      "TDopedIC.minimumT_achievable",
+      "TDopedIC.exact_t_count",
+      "TDopedIC.minimumT_subadditive",
+      "TDopedIC.all_large_refutations",
+      "TDopedIC.firstBreak_spec",
+      "TDopedIC.firstBreak_dichotomy",
+      "TDopedIC.tendsto_minimumT",
+      "TDopedIC.optimalRate_iff",
+      "TDopedIC.Boxes.occupancy",
+      "TDopedIC.Boxes.incidence",
+      "TDopedIC.Achievable.capacity",
+      "TDopedIC.Achievable.rate",
+      "TDopedIC.optimalRate_eq",
+      "TDopedIC.tendsto_minimumT_exact",
+      "TDopedIC.sharp_t_budget",
+      "TDopedIC.first_three",
+      "TDopedIC.achievable_of_reserve",
+      "TDopedIC.minimumT_sandwich",
+      "TDopedIC.ic_109_199",
+      "TDopedIC.ic_200_356",
+      "TDopedIC.ic_1000_1728"
+    ],
+    "root_inventory_sha256": "b304dc3ee8b2ebd5a50501432ed0f04c0fdee60f5cf057d98baef12591efb684",
+    "theorems": 724
+  }
+}
